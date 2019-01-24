@@ -4,8 +4,10 @@ See [Garoon REST API docs](https://developer.cybozu.io/hc/ja/articles/3600005033
 
 First, create a client.
 
+`subdomain` is the subdomain of `.cybozu.com`.
+
 ```go
-c, err := garoon.NewClient("xxx", "user", "password")
+c, err := garoon.NewClient("subdomain", "user", "password")
 ```
 
 * [Schedules](#schedules)
